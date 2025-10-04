@@ -129,7 +129,7 @@ print('\nConfusion Matrix for Decision Tree \n', confu_tree)
 
 confu_knn = confusion_matrix(Y_test, knn_pred)
 print('\nConfusion Matrix for Decision Tree \n', confu_knn)
-
+print()
 
 # Plot for Confusion Matrix of Logistic Regression
 
